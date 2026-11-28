@@ -1,0 +1,26 @@
+# My Embedded Systems Learning Journey — From Zero to Embedded Engineer
+
+I am Jeya Ganesh A, an ECE graduate. I am rebuilding my fundamentals from the beginning with the goal of becoming an Embedded Software / Firmware Engineer.
+
+This repository records what I learn, practise and build, one day at a time.
+
+## Daily plan
+- 1 hour: C Programming
+- 1 hour: Microcontrollers, Embedded Systems or Electronics
+
+## Progress
+
+| Day | Date | C Programming | Embedded Systems |
+|-----|------|---------------|------------------|
+| 01 | 28 Nov 2026 | [First C program](C-Programming/Day-01/) | [What is an embedded system?](Embedded-Systems/Fundamentals/day-01-what-is-an-embedded-system.md) |
+
+## Repository structure
+- `C-Programming/` : daily notes and programs
+- `Embedded-Systems/` : embedded, electronics and microcontroller notes
+- `ROADMAP.md` : what I plan to learn
+- `LEARNING-LOG.md` : short daily reflections
+
+Practice and project folders will be added when I have work to put in them.
+
+## Tools
+MacBook M1, VS Code, C compiler (Apple Clang), Git and GitHub

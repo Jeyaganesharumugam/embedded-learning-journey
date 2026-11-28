@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Compiled files
+*.o
+*.out
+hello
+about_me
+*.dSYM/
