@@ -13,3 +13,10 @@
 - Git: updated `.gitignore` for compiled files
 - One error I saw: `Undefined symbols "_main"`. It worked when I compiled again.
 - What I will revise tomorrow: format specifiers and Ohm's law
+
+## Day 03 (30 Nov 2026)
+- C: arithmetic operators, integer division, `%`, `scanf`
+- Electronics: series and parallel resistors
+- Project: Ohm's law calculator in `ohms_law.c`
+- Mistakes I made: `scanf("f")` instead of `"%f"` gave `inf` (division by 0). `/n` instead of `\n`.
+- What I will revise tomorrow: `scanf` format specifiers and the parallel formula
