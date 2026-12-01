@@ -20,3 +20,9 @@
 - Project: Ohm's law calculator in `ohms_law.c`
 - Mistakes I made: `scanf("f")` instead of `"%f"` gave `inf` (division by 0). `/n` instead of `\n`.
 - What I will revise tomorrow: `scanf` format specifiers and the parallel formula
+
+## Day 04 (01 Dec 2026)
+- C: if, else if, else, comparison operators
+- Electronics: digital logic levels
+- Mistake I made: missed & in scanf
+- What I will revise tomorrow: conditions and logic levels
