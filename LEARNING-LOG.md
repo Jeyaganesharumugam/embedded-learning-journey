@@ -26,3 +26,9 @@
 - Electronics: digital logic levels
 - Mistake I made: missed & in scanf
 - What I will revise tomorrow: conditions and logic levels
+
+## Day 05 (02 Dec 2026)
+- C: for, while, do-while, nested loops
+- Electronics: logic gates and truth table
+- One error I saw: linker error `symbol(s) not found` in `while_loop.c`. It worked when I compiled again.
+- What I will revise tomorrow: do-while and universal gates

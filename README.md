@@ -16,6 +16,7 @@ This repository records what I learn, practise and build, one day at a time.
 | 02 | 29 Nov 2026 | [Variables and data types](C-Programming/Day-02/) | [Voltage, current, resistance](Embedded-Systems/Electronics/day-02-voltage-current-resistance.md) |
 | 03 | 30 Nov 2026 | [Operators and input](C-Programming/Day-03/) | [Series and parallel resistors](Embedded-Systems/Electronics/day-03-series-parallel.md) |
 | 04 | 01 Dec 2026 | [if / else](C-Programming/Day-04/) | [Digital logic levels](Embedded-Systems/Electronics/day-04-logic-levels.md) |
+| 05 | 02 Dec 2026 | [Loops](C-Programming/Day-05/) | [Logic gates](Embedded-Systems/Electronics/day-05-logic-gates.md) |
 
 ## Repository structure
 - `C-Programming/` : daily notes and programs
