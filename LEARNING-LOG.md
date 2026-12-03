@@ -32,3 +32,8 @@
 - Electronics: logic gates and truth table
 - One error I saw: linker error `symbol(s) not found` in `while_loop.c`. It worked when I compiled again.
 - What I will revise tomorrow: do-while and universal gates
+
+## Day 06 (03 Dec 2026)
+- C: binary, hex, bitwise operators, set/clear/toggle/check bit
+- Electronics: how port register bits control pins
+- What I will revise tomorrow: the four bit patterns (set, clear, toggle, check)
