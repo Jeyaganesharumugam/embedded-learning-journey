@@ -37,3 +37,10 @@
 - C: binary, hex, bitwise operators, set/clear/toggle/check bit
 - Electronics: how port register bits control pins
 - What I will revise tomorrow: the four bit patterns (set, clear, toggle, check)
+
+
+## Day 07 (04 Dec 2026)
+- C: functions, parameters, return value
+- Electronics: LED and current limiting resistor
+- One mistake or doubt: I compiled from the wrong folder (`no such file or directory`). Then I forgot to save the file and got `Undefined symbols "_main"`.
+- What I will revise tomorrow: declaration vs definition, and the LED resistor formula
