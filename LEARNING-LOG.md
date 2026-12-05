@@ -44,3 +44,9 @@
 - Electronics: LED and current limiting resistor
 - One mistake or doubt: I compiled from the wrong folder (`no such file or directory`). Then I forgot to save the file and got `Undefined symbols "_main"`.
 - What I will revise tomorrow: declaration vs definition, and the LED resistor formula
+
+## Day 08 (05 Dec 2026)
+- C: arrays, index, loop through an array
+- Electronics: floating pin, pull-up and pull-down
+- One mistake or doubt: I was confused that with a pull-up, the pin reads 0 when the switch is pressed.
+- What I will revise tomorrow: array index (0 to size - 1) and pull-up vs pull-down

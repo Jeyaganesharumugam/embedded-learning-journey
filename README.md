@@ -19,6 +19,7 @@ This repository records what I learn, practise and build, one day at a time.
 | 05 | 02 Dec 2026 | [Loops](C-Programming/Day-05/) | [Logic gates](Embedded-Systems/Electronics/day-05-logic-gates.md) |
 | 06 | 03 Dec 2026 | [Bitwise](C-Programming/Day-06/) | [Binary and hex](Embedded-Systems/Electronics/day-06-binary-hex.md) |
 | 07 | 04 Dec 2026 | [Functions](C-Programming/Day-07/) | [LED resistor](Embedded-Systems/Electronics/day-07-led-resistor.md) |
+| 08 | 05 Dec 2026 | [Arrays](C-Programming/Day-08/) | [Pull-up and pull-down](Embedded-Systems/Electronics/day-08-pull-up-pull-down.md) |
 
 ## Repository structure
 - `C-Programming/` : daily notes and programs
