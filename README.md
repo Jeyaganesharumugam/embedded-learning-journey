@@ -20,6 +20,7 @@ This repository records what I learn, practise and build, one day at a time.
 | 06 | 03 Dec 2026 | [Bitwise](C-Programming/Day-06/) | [Binary and hex](Embedded-Systems/Electronics/day-06-binary-hex.md) |
 | 07 | 04 Dec 2026 | [Functions](C-Programming/Day-07/) | [LED resistor](Embedded-Systems/Electronics/day-07-led-resistor.md) |
 | 08 | 05 Dec 2026 | [Arrays](C-Programming/Day-08/) | [Pull-up and pull-down](Embedded-Systems/Electronics/day-08-pull-up-pull-down.md) |
+| 09 | 07 Dec 2026 | [Pointers](C-Programming/Day-09/) | [Transistor as a switch](Embedded-Systems/Electronics/day-09-transistor-switch.md) |
 
 ## Repository structure
 - `C-Programming/` : daily notes and programs

@@ -50,3 +50,9 @@
 - Electronics: floating pin, pull-up and pull-down
 - One mistake or doubt: I was confused that with a pull-up, the pin reads 0 when the switch is pressed.
 - What I will revise tomorrow: array index (0 to size - 1) and pull-up vs pull-down
+
+## Day 09 (07 Dec 2026)
+- C: pointers, address-of and dereference, swap
+- Electronics: transistor as a switch, base resistor
+- One mistake or doubt: 
+- What I will revise tomorrow: & vs *, and cut-off vs saturation
