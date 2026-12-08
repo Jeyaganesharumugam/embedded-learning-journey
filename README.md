@@ -21,6 +21,7 @@ This repository records what I learn, practise and build, one day at a time.
 | 07 | 04 Dec 2026 | [Functions](C-Programming/Day-07/) | [LED resistor](Embedded-Systems/Electronics/day-07-led-resistor.md) |
 | 08 | 05 Dec 2026 | [Arrays](C-Programming/Day-08/) | [Pull-up and pull-down](Embedded-Systems/Electronics/day-08-pull-up-pull-down.md) |
 | 09 | 07 Dec 2026 | [Pointers](C-Programming/Day-09/) | [Transistor as a switch](Embedded-Systems/Electronics/day-09-transistor-switch.md) |
+| 10 | 08 Dec 2026 | [Strings](C-Programming/Day-10/) | [8051 basics](Embedded-Systems/Microcontrollers/day-10-8051-basics.md) |
 
 ## Repository structure
 - `C-Programming/` : daily notes and programs

@@ -56,3 +56,10 @@
 - Electronics: transistor as a switch, base resistor
 - One mistake or doubt: 
 - What I will revise tomorrow: & vs *, and cut-off vs saturation
+
+
+## Day 10 (08 Dec 2026)
+- C: strings, null character, strlen vs sizeof
+- Microcontroller: 8051 features and ports
+- One mistake or doubt: 
+- What I will revise tomorrow: the null character and 8051 features
