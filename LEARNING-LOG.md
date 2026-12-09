@@ -63,3 +63,10 @@
 - Microcontroller: 8051 features and ports
 - One mistake or doubt: 
 - What I will revise tomorrow: the null character and 8051 features
+
+
+## Day 11 (09 Dec 2026)
+- C: structures, dot and arrow operators
+- Microcontroller: 8051 ports, LED blink
+- One mistake or doubt: 
+- What I will revise tomorrow: . vs ->, and which port does what
