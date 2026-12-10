@@ -70,3 +70,10 @@
 - Microcontroller: 8051 ports, LED blink
 - One mistake or doubt: 
 - What I will revise tomorrow: . vs ->, and which port does what
+
+
+## Day 12 (10 Dec 2026)
+- C: #define, const, enum, typedef
+- Microcontroller: 8051 timer, delay calculation
+- One mistake or doubt: 
+- What I will revise tomorrow: #define vs const, and the timer delay formula

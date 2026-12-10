@@ -23,6 +23,7 @@ This repository records what I learn, practise and build, one day at a time.
 | 09 | 07 Dec 2026 | [Pointers](C-Programming/Day-09/) | [Transistor as a switch](Embedded-Systems/Electronics/day-09-transistor-switch.md) |
 | 10 | 08 Dec 2026 | [Strings](C-Programming/Day-10/) | [8051 basics](Embedded-Systems/Microcontrollers/day-10-8051-basics.md) |
 | 11 | 09 Dec 2026 | [Structures](C-Programming/Day-11/) | [8051 ports and LED](Embedded-Systems/Microcontrollers/day-11-8051-ports-led.md) |
+| 12 | 10 Dec 2026 | [define, const, enum, typedef](C-Programming/Day-12/) | [8051 timer](Embedded-Systems/Microcontrollers/day-12-8051-timer.md) |
 
 ## Repository structure
 - `C-Programming/` : daily notes and programs
