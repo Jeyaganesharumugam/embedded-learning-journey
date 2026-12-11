@@ -77,3 +77,10 @@
 - Microcontroller: 8051 timer, delay calculation
 - One mistake or doubt: 
 - What I will revise tomorrow: #define vs const, and the timer delay formula
+
+
+## Day 13 (12 Dec 2026)
+- C: pointers and arrays, passing an array to a function
+- Microcontroller: 8051 interrupts, IE register, ISR
+- One mistake or doubt: 
+- What I will revise tomorrow: p + 1 on an int pointer, and the five interrupt sources
