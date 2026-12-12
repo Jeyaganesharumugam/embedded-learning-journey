@@ -25,6 +25,7 @@ This repository records what I learn, practise and build, one day at a time.
 | 11 | 09 Dec 2026 | [Structures](C-Programming/Day-11/) | [8051 ports and LED](Embedded-Systems/Microcontrollers/day-11-8051-ports-led.md) |
 | 12 | 10 Dec 2026 | [define, const, enum, typedef](C-Programming/Day-12/) | [8051 timer](Embedded-Systems/Microcontrollers/day-12-8051-timer.md) |
 | 13 | 12 Dec 2026 | [Pointers and arrays](C-Programming/Day-13/) | [8051 interrupts](Embedded-Systems/Microcontrollers/day-13-8051-interrupts.md) |
+| 14 | 12 Dec 2026 | [Week 2 revision: LED chaser project](C-Programming/Day-14/) | [8051 UART](Embedded-Systems/Microcontrollers/day-14-8051-uart.md) |
 
 ## Repository structure
 - `C-Programming/` : daily notes and programs

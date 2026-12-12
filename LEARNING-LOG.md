@@ -84,3 +84,10 @@
 - Microcontroller: 8051 interrupts, IE register, ISR
 - One mistake or doubt: 
 - What I will revise tomorrow: p + 1 on an int pointer, and the five interrupt sources
+
+
+## Day 14 (12 Dec 2026)
+- C: Week 2 revision, LED chaser mini project
+- Microcontroller: 8051 UART, baud rate, SBUF and SCON
+- One mistake or doubt: 
+- What I will revise tomorrow: the TH1 baud formula and pointer to structure
