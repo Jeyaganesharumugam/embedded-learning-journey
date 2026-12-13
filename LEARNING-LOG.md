@@ -91,3 +91,10 @@
 - Microcontroller: 8051 UART, baud rate, SBUF and SCON
 - One mistake or doubt: 
 - What I will revise tomorrow: the TH1 baud formula and pointer to structure
+
+
+## Day 15 (13 Dec 2026)
+- C: static, volatile, function pointers
+- Microcontroller: 16x2 LCD interfacing, RS, E, commands
+- One mistake or doubt: 
+- What I will revise tomorrow: why volatile is needed, and the LCD commands 0x38, 0x0C, 0x01
