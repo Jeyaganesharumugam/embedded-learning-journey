@@ -98,3 +98,10 @@
 - Microcontroller: 16x2 LCD interfacing, RS, E, commands
 - One mistake or doubt: 
 - What I will revise tomorrow: why volatile is needed, and the LCD commands 0x38, 0x0C, 0x01
+
+
+## Day 16 (15 Dec 2026)
+- C: header files, multiple .c files, include guard
+- Microcontroller: 7-segment display, lookup table of digit codes
+- One mistake or doubt: 
+- What I will revise tomorrow: include guard, and common cathode vs common anode
