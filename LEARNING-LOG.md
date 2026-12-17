@@ -105,3 +105,10 @@
 - Microcontroller: 7-segment display, lookup table of digit codes
 - One mistake or doubt: 
 - What I will revise tomorrow: include guard, and common cathode vs common anode
+
+
+## Day 17 (16 Dec 2026)
+- C: switch-case, state machine, ADC value conversion
+- Microcontroller: ADC, resolution, step size, ADC0804
+- One mistake or doubt: 
+- What I will revise tomorrow: break in switch, and the ADC step size formula

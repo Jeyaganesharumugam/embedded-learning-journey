@@ -28,6 +28,7 @@ This repository records what I learn, practise and build, one day at a time.
 | 14 | 12 Dec 2026 | [Week 2 revision: LED chaser project](C-Programming/Day-14/) | [8051 UART](Embedded-Systems/Microcontrollers/day-14-8051-uart.md) |
 | 15 | 13 Dec 2026 | [static, volatile, function pointers](C-Programming/Day-15/) | [8051 LCD](Embedded-Systems/Microcontrollers/day-15-8051-lcd.md) |
 | 16 | 15 Dec 2026 | [Header files and modules](C-Programming/Day-16/) | [8051 seven segment](Embedded-Systems/Microcontrollers/day-16-8051-seven-segment.md) |
+| 17 | 16 Dec 2026 | [switch-case and state machine](C-Programming/Day-17/) | [ADC](Embedded-Systems/Microcontrollers/day-17-adc.md) |
 
 ## Repository structure
 - `C-Programming/` : daily notes and programs
