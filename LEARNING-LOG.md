@@ -112,3 +112,10 @@
 - Microcontroller: ADC, resolution, step size, ADC0804
 - One mistake or doubt: 
 - What I will revise tomorrow: break in switch, and the ADC step size formula
+
+
+## Day 18 (19 Dec 2026)
+- C: hardware registers as struct and pointer, volatile, union, endianness
+- Microcontroller: PIC16F877A features, TRIS register, 8051 vs PIC
+- One mistake or doubt: 
+- What I will revise tomorrow: TRIS 1 = input, and why registers are volatile
